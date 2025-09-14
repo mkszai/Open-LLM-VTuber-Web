@@ -17,7 +17,6 @@ import { CharacterConfigProvider } from "./context/character-config-context";
 import { Toaster } from "./components/ui/toaster";
 import { VADProvider } from "./context/vad-context";
 import { Live2D } from "./components/canvas/live2d";
-import { VRMComponent } from "./components/canvas/vrm";
 import TitleBar from "./components/electron/title-bar";
 import { InputSubtitle } from "./components/electron/input-subtitle";
 import { ProactiveSpeakProvider } from "./context/proactive-speak-context";
@@ -102,8 +101,7 @@ function AppContent(): JSX.Element {
           ? getResponsiveLive2DWindowStyle(showSidebar)
           : live2dPetStyle)}
       >
-        {/* <Live2D /> */}
-        <VRMComponent modelPath="/models/芙宁娜.vrm" />
+        <Live2D />
       </Box>
 
       {/* Conditional Rendering of Window UI */}
